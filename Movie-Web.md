@@ -1,15 +1,13 @@
 <!DOCTYPE html>
 <html>
-<title>Home - Google Drive</title>
-<link rel="icon" type="image/x-icon" href="/images/DriveIMGICO.svg">
 <body>
-<h1>Movies and Shows On School Chromebooks?</h1>
+<h1>Movies and Shows On School Chromebooks!</h1>
 <h3>Want to know how to get any movie or show on school chromebooks? Its easy!</h3>
 <h3>Materials:</h3>
 <p>
 <ul>
     <li>A phone with access to the internet</li>
-    <li>Access to this website or a github account to make your own: https://whimsical-longma-4887b3.netlify.app/</li>
+    <li>Access to this website or a github account to make your own: <a href="https://whimsical-longma-4887b3.netlify.app/" /a>https://whimsical-longma-4887b3.netlify.app/</li>
     <li>Access to schools gmail account to send yourself links</li>
 </ul>
 <h2>Steps:</h2>
